@@ -26,17 +26,19 @@ In `existing-stores.csv`, `location` says where the map point came from:
 
 43 new stores are more than 5 km from every existing beat, so they have no seller or beat yet.
 
-## Run it
+## Where it runs
 
-There is nothing to build. Serve the folder with any web server:
+Live at https://newshop.srv2313559.hstgr.cloud on the Hostinger server, behind a password. Projects there: `new-shop` serves the site, and `new-shop-frontdoor` added its address to the shared web server.
+
+The live site is a copy taken when it was deployed. Changes on GitHub do not appear there until the `new-shop` project is deployed again with a fresh download link.
+
+To run it on a computer, serve the folder and open http://localhost:8000:
 
 ```
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. On a phone, browsers allow GPS only on an **https** address, so the app must be hosted for sellers to use it.
-
-The data includes store phone numbers. Keep this repository private, and put a password on the site when you host it.
+The data includes store phone numbers, so keep this repository private and the site behind its password.
 
 ## Libraries
 
